@@ -1,6 +1,6 @@
 ## 💼 Work
 
-- [Comfy-Org/ComfyUI_frontend](https://github.com/Comfy-Org/ComfyUI_frontend): billing & checkout, auth & sessions, workspaces and accounts across local ComfyUI, Desktop and Cloud
+- [Comfy-Org/ComfyUI_frontend](https://github.com/Comfy-Org/ComfyUI_frontend)
 - [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)
 
 ## 🌐 Open-source projects I've contributed to
