@@ -18,6 +18,9 @@ EXCLUDE_OWNERS = {
     "stimpacks", "stimpacks-barrack", "PPO-F-MAN", "sae-nae-gi",
 }
 MIN_STARS = 500
+# Repos where maintainers re-landed my PRs as their own with a Co-authored-by
+# trailer, so no PR of mine shows as merged even though my commits are in main.
+COAUTHORED = {"BerriAI/litellm"}
 README = os.path.join(os.path.dirname(__file__), "..", "README.md")
 
 
@@ -64,7 +67,7 @@ def replace_block(text, name, body):
 def main():
     base = f"author:{USER}+is:pr+is:public"
     excl = "+".join(f"-user:{o}" for o in sorted(EXCLUDE_OWNERS))
-    repos = search_repos(f"{base}+{excl}")
+    repos = search_repos(f"{base}+{excl}") | COAUTHORED
 
     rows = []
     for full in sorted(repos):
@@ -72,7 +75,7 @@ def main():
         if meta["private"] or meta["fork"] or meta["stargazers_count"] < MIN_STARS:
             continue
         # A project counts once at least one PR has been merged there.
-        if search_count(f"{base}+is:merged+repo:{full}") == 0:
+        if full not in COAUTHORED and search_count(f"{base}+is:merged+repo:{full}") == 0:
             continue
         desc = re.sub(r"^([^\w\[]+|\[[^\]]*\]\s*)+", "", (meta.get("description") or "").strip())
         desc = re.split(r"(?<=\w{3}[.!?])\s+(?=[A-Z])", desc, maxsplit=1)[0].rstrip(".")
