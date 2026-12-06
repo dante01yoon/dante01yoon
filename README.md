@@ -1,10 +1,3 @@
-### Hi, I'm Dante 👋
-
-Software engineer at **Comfy Org**, working on the frontend of [ComfyUI](https://github.com/Comfy-Org/ComfyUI_frontend), the node-based generative AI app.
-Outside of work I contribute to open-source AI, knowledge-graph and developer tooling projects.
-
----
-
 ## 💼 Work
 
 - [Comfy-Org/ComfyUI_frontend](https://github.com/Comfy-Org/ComfyUI_frontend): billing & checkout, auth & sessions, workspaces and accounts across local ComfyUI, Desktop and Cloud
