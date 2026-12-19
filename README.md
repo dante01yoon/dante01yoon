@@ -25,6 +25,7 @@
 
 ## 🛠 Side projects
 
+- [slop-zero](https://github.com/dante01yoon/slop-zero): cloud-agnostic AI-slop evaluator & English humanizer (4-detector ensemble, 2-stage restructuring, QLoRA/DPO fine-tuning, As-Is/To-Be UI highlights) with a native Rust CLI/MCP proxy and on-demand GCP/AWS/Railway workers.
 - [astra-orchestrator](https://github.com/dante01yoon/astra-orchestrator): one agent plans and reviews, another implements. A Codex skill/plugin and a standalone CLI with test gates and token receipts.
 
 **Stack:** TypeScript · Vue · React · Node.js · Python
