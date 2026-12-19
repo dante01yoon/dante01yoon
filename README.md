@@ -40,13 +40,13 @@
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/stablyai/orca"><img src="https://github.com/stablyai.png?size=120" width="56" height="56" alt="stablyai"/></a><br/>
 <a href="https://github.com/stablyai/orca"><b>stablyai/orca</b></a><br/>
-<img src="https://img.shields.io/badge/%E2%98%85-196.5k-f5c518?style=flat-square" alt="196507 stars"/> <a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Adante01yoon+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-4-8957e5?style=flat-square" alt="4 merged PRs"/></a><br/>
+<img src="https://img.shields.io/badge/%E2%98%85-196.5k-f5c518?style=flat-square" alt="196510 stars"/> <a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Adante01yoon+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-4-8957e5?style=flat-square" alt="4 merged PRs"/></a><br/>
 <small>Orca lets you run a fleet of bots with your own subscription (e.g. Claude…</small>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/BerriAI/litellm"><img src="https://github.com/BerriAI.png?size=120" width="56" height="56" alt="BerriAI"/></a><br/>
 <a href="https://github.com/BerriAI/litellm"><b>BerriAI/litellm</b></a><br/>
-<img src="https://img.shields.io/badge/%E2%98%85-65.3k-f5c518?style=flat-square" alt="65334 stars"/> <img src="https://img.shields.io/badge/commits-co--authored-8957e5?style=flat-square" alt="co-authored commits"/><br/>
+<img src="https://img.shields.io/badge/%E2%98%85-65.3k-f5c518?style=flat-square" alt="65335 stars"/> <img src="https://img.shields.io/badge/commits-co--authored-8957e5?style=flat-square" alt="co-authored commits"/><br/>
 <small>The fastest, litest AI Gateway</small>
 </td>
 <td align="center" valign="top" width="33%">
@@ -80,7 +80,7 @@
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/NandhaKishorM/laya"><img src="https://github.com/NandhaKishorM.png?size=120" width="56" height="56" alt="NandhaKishorM"/></a><br/>
 <a href="https://github.com/NandhaKishorM/laya"><b>NandhaKishorM/laya</b></a><br/>
-<img src="https://img.shields.io/badge/%E2%98%85-36.4k-f5c518?style=flat-square" alt="36434 stars"/> <a href="https://github.com/NandhaKishorM/laya/pulls?q=is%3Apr+author%3Adante01yoon+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-36-8957e5?style=flat-square" alt="36 merged PRs"/></a><br/>
+<img src="https://img.shields.io/badge/%E2%98%85-36.4k-f5c518?style=flat-square" alt="36435 stars"/> <a href="https://github.com/NandhaKishorM/laya/pulls?q=is%3Apr+author%3Adante01yoon+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-36-8957e5?style=flat-square" alt="36 merged PRs"/></a><br/>
 <small>Non-autoregressive System 1 decision engine</small>
 </td>
 <td align="center" valign="top" width="33%">
