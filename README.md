@@ -1,13 +1,8 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0969da,100:8957e5&height=180&section=header&text=dante01yoon&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Frontend%20Engineer%20%C2%B7%20Open-source%20Contributor&descAlignY=58&descSize=16" alt="header"/>
-</p>
-
 <!-- STATS:START -->
 <p align="center">
 <img src="https://img.shields.io/badge/open--source_projects-14-0969da?style=for-the-badge&logo=github&logoColor=white" alt="projects"/>
-<img src="https://img.shields.io/badge/merged_OSS_PRs-106-8957e5?style=for-the-badge&logo=git&logoColor=white" alt="merged OSS PRs"/>
+<img src="https://img.shields.io/badge/merged_OSS_PRs-1%2C372-8957e5?style=for-the-badge&logo=git&logoColor=white" alt="merged OSS PRs"/>
 <img src="https://img.shields.io/badge/stars_across_projects-544.3k-d4a017?style=for-the-badge&logo=starship&logoColor=white" alt="stars"/>
-<img src="https://img.shields.io/badge/PRs_at_Comfy-1%2C266-1f883d?style=for-the-badge&logo=github&logoColor=white" alt="PRs at Comfy"/>
 </p>
 <!-- STATS:END -->
 
@@ -25,7 +20,7 @@
 <td align="center" valign="top" width="50%">
 <a href="https://github.com/Comfy-Org/ComfyUI"><img src="https://github.com/Comfy-Org.png?size=120" width="56" height="56" alt="Comfy-Org"/></a><br/>
 <a href="https://github.com/Comfy-Org/ComfyUI"><b>Comfy-Org/ComfyUI</b></a><br/>
-<img src="https://img.shields.io/badge/%E2%98%85-152.1k-f5c518?style=flat-square" alt="152065 stars"/> <a href="https://github.com/Comfy-Org/ComfyUI/pulls?q=is%3Apr+author%3Adante01yoon+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-7-8957e5?style=flat-square" alt="7 merged PRs"/></a><br/>
+<img src="https://img.shields.io/badge/%E2%98%85-152.1k-f5c518?style=flat-square" alt="152067 stars"/> <a href="https://github.com/Comfy-Org/ComfyUI/pulls?q=is%3Apr+author%3Adante01yoon+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-7-8957e5?style=flat-square" alt="7 merged PRs"/></a><br/>
 <small>The most powerful and modular diffusion model GUI, api and backend with a…</small>
 </td>
 </tr>
@@ -40,7 +35,7 @@
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/stablyai/orca"><img src="https://github.com/stablyai.png?size=120" width="56" height="56" alt="stablyai"/></a><br/>
 <a href="https://github.com/stablyai/orca"><b>stablyai/orca</b></a><br/>
-<img src="https://img.shields.io/badge/%E2%98%85-196.5k-f5c518?style=flat-square" alt="196510 stars"/> <a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Adante01yoon+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-4-8957e5?style=flat-square" alt="4 merged PRs"/></a><br/>
+<img src="https://img.shields.io/badge/%E2%98%85-196.5k-f5c518?style=flat-square" alt="196518 stars"/> <a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Adante01yoon+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-4-8957e5?style=flat-square" alt="4 merged PRs"/></a><br/>
 <small>Orca lets you run a fleet of bots with your own subscription (e.g. Claude…</small>
 </td>
 <td align="center" valign="top" width="33%">
@@ -72,7 +67,7 @@
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/meta/astryx"><img src="https://github.com/meta.png?size=120" width="56" height="56" alt="meta"/></a><br/>
 <a href="https://github.com/meta/astryx"><b>meta/astryx</b></a><br/>
-<img src="https://img.shields.io/badge/%E2%98%85-36.7k-f5c518?style=flat-square" alt="36732 stars"/> <a href="https://github.com/meta/astryx/pulls?q=is%3Apr+author%3Adante01yoon+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-25-8957e5?style=flat-square" alt="25 merged PRs"/></a><br/>
+<img src="https://img.shields.io/badge/%E2%98%85-36.7k-f5c518?style=flat-square" alt="36733 stars"/> <a href="https://github.com/meta/astryx/pulls?q=is%3Apr+author%3Adante01yoon+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-25-8957e5?style=flat-square" alt="25 merged PRs"/></a><br/>
 <small>An open source design system that&#x27;s fully customizable and agent ready</small>
 </td>
 </tr>
@@ -86,7 +81,7 @@
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/magnitudedev/magnitude"><img src="https://github.com/magnitudedev.png?size=120" width="56" height="56" alt="magnitudedev"/></a><br/>
 <a href="https://github.com/magnitudedev/magnitude"><b>magnitudedev/magnitude</b></a><br/>
-<img src="https://img.shields.io/badge/%E2%98%85-22.9k-f5c518?style=flat-square" alt="22885 stars"/> <a href="https://github.com/magnitudedev/magnitude/pulls?q=is%3Apr+author%3Adante01yoon+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-3-8957e5?style=flat-square" alt="3 merged PRs"/></a><br/>
+<img src="https://img.shields.io/badge/%E2%98%85-22.9k-f5c518?style=flat-square" alt="22890 stars"/> <a href="https://github.com/magnitudedev/magnitude/pulls?q=is%3Apr+author%3Adante01yoon+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-3-8957e5?style=flat-square" alt="3 merged PRs"/></a><br/>
 <small>Open source inference engine that spreads models across your GPU, RAM, and…</small>
 </td>
 <td align="center" valign="top" width="33%">
@@ -149,12 +144,6 @@
 </td>
 </tr>
 </table>
-
-## 🧰 Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,vue,react,nodejs,python,rust,vite,tailwind,docker,gcp,githubactions&perline=12" alt="stack"/>
-</p>
 
 ## 🐍 Activity
 

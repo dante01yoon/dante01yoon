@@ -147,9 +147,8 @@ def main():
     stats = (
         '<p align="center">\n'
         f'<img src="{badge("open-source projects", len(rows), "0969da", "github")}" alt="projects"/>\n'
-        f'<img src="{badge("merged OSS PRs", oss_merged, "8957e5", "git")}" alt="merged OSS PRs"/>\n'
+        f'<img src="{badge("merged OSS PRs", f"{oss_merged + work_merged:,}", "8957e5", "git")}" alt="merged OSS PRs"/>\n'
         f'<img src="{badge("stars across projects", fmt_stars(oss_stars), "d4a017", "starship")}" alt="stars"/>\n'
-        f'<img src="{badge("PRs at Comfy", f"{work_merged:,}", "1f883d", "github")}" alt="PRs at Comfy"/>\n'
         '</p>\n'
     )
 
