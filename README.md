@@ -132,6 +132,14 @@
 
 <table>
 <tr>
+<td valign="top" colspan="2">
+<a href="https://github.com/dante01yoon/ai-phone-assistant"><b>ai-phone-assistant</b></a> — self-hosted bilingual AI phone agent<br/>
+<small>Answers and screens my calls, presses IVR keys, waits silently on hold, and rings me when a human picks up. Live transcript, private mid-call instructions, one-tap take-over, and VIP / code-word escalation enforced in code. Asterisk 20 + Twilio + Gemini Live, with a 12-scenario Asterisk e2e gate.</small><br/><br/>
+<a href="https://github.com/dante01yoon/ai-phone-assistant"><img src="https://raw.githubusercontent.com/dante01yoon/ai-phone-assistant/main/docs/assets/screenshots/05-live-call.png" width="100%" alt="Live call view: AI on hold, human answers, handoff, take-over button"/></a><br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Asterisk-F68F1E?style=flat-square&logo=asterisk&logoColor=white"/> <img src="https://img.shields.io/badge/Gemini_Live-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/> <img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white"/>
+</td>
+</tr>
+<tr>
 <td valign="top" width="50%">
 <a href="https://github.com/dante01yoon/slop-zero"><b>slop-zero</b></a><br/>
 <small>Cloud-agnostic AI-slop evaluator & English humanizer: 4-detector ensemble, 2-stage restructuring, QLoRA/DPO fine-tuning, As-Is/To-Be UI highlights. Native Rust CLI/MCP proxy with on-demand GCP/AWS/Railway workers.</small><br/><br/>
