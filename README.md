@@ -138,24 +138,28 @@
 
 <table>
 <tr>
-<td valign="top" colspan="2">
-<a href="https://github.com/dante01yoon/ai-phone-assistant"><img src="https://raw.githubusercontent.com/dante01yoon/ai-phone-assistant/main/docs/assets/icon.png" width="64" height="64" align="left" alt="ai-phone-assistant icon"/></a>
-<a href="https://github.com/dante01yoon/ai-phone-assistant"><b>ai-phone-assistant</b></a> — self-hosted bilingual AI phone agent (open source, AGPL-3.0)<br/>
-<small>Answers and screens my calls, presses IVR keys, waits silently on hold, and rings me when a human picks up. Live transcript, private mid-call instructions, one-tap take-over, and VIP / code-word escalation enforced in code. Asterisk 20 + Twilio + Gemini Live, with a 12-scenario Asterisk e2e gate.</small><br/><br/>
-<a href="https://github.com/dante01yoon/ai-phone-assistant"><img src="https://raw.githubusercontent.com/dante01yoon/ai-phone-assistant/main/docs/assets/screenshots/05-live-call.png" width="100%" alt="Live call view: AI on hold, human answers, handoff, take-over button"/></a><br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Asterisk-F68F1E?style=flat-square&logo=asterisk&logoColor=white"/> <img src="https://img.shields.io/badge/Gemini_Live-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/> <img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white"/>
+<td valign="top" width="50%">
+<a href="https://github.com/dante01yoon/ai-phone-assistant"><img src="https://raw.githubusercontent.com/dante01yoon/ai-phone-assistant/main/docs/assets/icon.png" width="56" height="56" alt="ai-phone-assistant icon"/></a><br/>
+<a href="https://github.com/dante01yoon/ai-phone-assistant"><b>ai-phone-assistant</b></a><br/>
+Self-hosted bilingual AI phone agent<br/><br/>
+<a href="https://github.com/dante01yoon/ai-phone-assistant"><img src="https://raw.githubusercontent.com/dante01yoon/ai-phone-assistant/main/docs/assets/screenshots/05-live-call.png" width="100%" alt="Live call view on demo data: the AI waits on hold, a person answers, and the owner can take over"/></a><br/><br/>
+<small>Answers and screens my calls, presses IVR keys, waits silently on hold, and rings me when a human picks up. I can read the live transcript, send private instructions mid-call, or take over. VIP and code-word escalation is enforced in code, outside the model.</small><br/><br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Asterisk-F68F1E?style=flat-square&logo=asterisk&logoColor=white" alt="Asterisk"/> <img src="https://img.shields.io/badge/Gemini_Live-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini Live"/> <img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white" alt="Twilio"/>
+</td>
+<td valign="top" width="50%">
+<a href="https://github.com/dante01yoon/slop-zero"><img src="https://raw.githubusercontent.com/dante01yoon/dante01yoon/main/assets/slop-zero-icon.svg" width="56" height="56" alt="slop-zero icon"/></a><br/>
+<a href="https://github.com/dante01yoon/slop-zero"><b>slop-zero</b></a><br/>
+Open-source AI-slop detector and rewriter<br/><br/>
+<a href="https://github.com/dante01yoon/slop-zero"><img src="https://raw.githubusercontent.com/dante01yoon/dante01yoon/main/assets/slop-zero-highlights.png" width="100%" alt="Highlight view on a demo text: clichés marked red in the AI draft, new wording marked green in the rewrite"/></a><br/><br/>
+<small>Marks AI clichés in English, Korean, Chinese, and Spanish, and explains each one. The Rust CLI and MCP server check text locally. An optional self-hosted worker adds model-based detectors and rewrites drafts, then checks for lost meaning, code, or URLs.</small><br/><br/>
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/MCP-111111?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP"/> <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/>
 </td>
 </tr>
 <tr>
-<td valign="top" width="50%">
-<a href="https://github.com/dante01yoon/slop-zero"><b>slop-zero</b></a><br/>
-<small>Cloud-agnostic AI-slop evaluator & English humanizer: 4-detector ensemble, 2-stage restructuring, QLoRA/DPO fine-tuning, As-Is/To-Be UI highlights. Native Rust CLI/MCP proxy with on-demand GCP/AWS/Railway workers.</small><br/><br/>
-<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/MCP-111111?style=flat-square"/>
-</td>
-<td valign="top" width="50%">
+<td valign="top" colspan="2">
 <a href="https://github.com/dante01yoon/astra-orchestrator"><b>astra-orchestrator</b></a><br/>
-<small>One agent plans and reviews, another implements. A Codex skill/plugin and a standalone CLI with test gates and token receipts.</small><br/><br/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/Codex-111111?style=flat-square"/>
+<small>One agent plans and reviews, another implements. A Codex skill/plugin and a standalone CLI with test gates and token receipts.</small><br/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/Codex-111111?style=flat-square" alt="Codex"/>
 </td>
 </tr>
 </table>
