@@ -178,6 +178,16 @@
 
 <table>
 <tr>
+<td valign="top" colspan="2">
+<a href="https://github.com/dante01yoon/storyajar"><img src="https://raw.githubusercontent.com/dante01yoon/storyajar/main/docs/media/favicon.svg" width="56" height="56" alt="StoryAjar icon"/></a><br/>
+<a href="https://github.com/dante01yoon/storyajar"><b>storyajar</b></a> · <a href="https://storyajar.com">storyajar.com</a><br/>
+Open-source engine for stories you play by writing<br/><br/>
+<a href="https://storyajar.com/stories"><img src="https://raw.githubusercontent.com/dante01yoon/dante01yoon/main/assets/storyajar.jpg" width="100%" alt="Covers of five StoryAjar stories: a captured grand duke, a widow in a veil, a programmer with a tiny green AI, a brawler under a red umbrella and a midnight signature on Wall Street"/></a><br/><br/>
+<small>The AI writes the scene, and code keeps the dice, the money and the secrets, so a bold plan can fail and a character can't tell you what it doesn't know. Runs on your computer with a Claude or ChatGPT subscription, an API key or a local model. Eight stories are included, and every screen can be replaced.</small><br/><br/>
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro"/> <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers"/>
+</td>
+</tr>
+<tr>
 <td valign="top" width="50%">
 <a href="https://github.com/dante01yoon/ai-phone-assistant"><img src="https://raw.githubusercontent.com/dante01yoon/ai-phone-assistant/main/docs/assets/icon.png" width="56" height="56" alt="ai-phone-assistant icon"/></a><br/>
 <a href="https://github.com/dante01yoon/ai-phone-assistant"><b>ai-phone-assistant</b></a><br/>
